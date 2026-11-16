@@ -1,7 +1,7 @@
 <h1 align="center">José Burguillos</h1>
 
 <p align="center">
-  <strong>Desarrollador web junior · Angular · Node.js · APIs REST · Automatización e IA</strong>
+  <strong>Desarrollador Full-Stack junior · Python · Angular · Node.js · IA, RAG y automatización</strong>
 </p>
 
 <p align="center">
@@ -12,13 +12,13 @@
 
 ## Sobre mí
 
-Desarrollador web junior de Lucena (Córdoba), con formación en Desarrollo de Aplicaciones Web (DAW, modalidad bilingüe) y en Sistemas Microinformáticos y Redes (SMR). Trabajo con Angular, Node.js, C# y APIs REST, y construyo automatizaciones con n8n, modelos locales con Ollama y servicios serverless con Cloudflare Workers.
+Desarrollador web junior de Lucena (Córdoba), con formación en Desarrollo de Aplicaciones Web (DAW, modalidad bilingüe) y en Sistemas Microinformáticos y Redes (SMR). Trabajo con Python, Angular, Node.js, C# y APIs REST, y construyo soluciones de IA: sistemas RAG con LangChain y LangGraph, automatizaciones con n8n, modelos locales con Ollama y servicios serverless con Cloudflare Workers.
 
 Disponible para trabajo presencial, híbrido o remoto, y para desplazamientos.
 
 ## Ahora mismo
 
-Sigo formándome en inteligencia artificial y machine learning.
+Aprendiendo a construir sistemas **RAG y agentes con LangGraph**. Mi primer proyecto es un [RAG autocorrectivo](https://github.com/JoseBurguillos/MiPrimerRag) que valida lo que recupera antes de responder. En paralelo sigo formándome en machine learning con Python, NumPy y pandas.
 
 ## Stack
 
@@ -27,11 +27,17 @@ Sigo formándome en inteligencia artificial y machine learning.
 | Frontend | Angular, React, TypeScript, JavaScript, HTML5, CSS3 |
 | Backend y APIs | Node.js, Express, C#, Python, APIs REST, JWT |
 | Bases de datos | MongoDB, SQL, PostgreSQL, MySQL, SQLite |
-| Automatización, IA y cloud | n8n, Ollama, APIs de IA, WhatsApp Cloud API, FLUX, Cloudflare Workers |
+| IA y LLMs | RAG, LangChain, LangGraph, ChromaDB, Ollama, Pydantic, APIs de IA |
+| Datos y ML | Python, NumPy, pandas, fundamentos de machine learning |
+| Automatización y cloud | n8n, WhatsApp Cloud API, FLUX, Cloudflare Workers, Vercel |
 | Sistemas y redes | Windows 10/11, Windows Server, Active Directory, Microsoft 365, Linux, LAN/Wi-Fi |
 | Herramientas | Git, GitHub, Docker, Postman, VirtualBox, Cisco Packet Tracer, Clonezilla |
 
 ## Proyectos destacados
+
+**[RAG autocorrectivo con LangGraph](https://github.com/JoseBurguillos/MiPrimerRag)** · Proyecto personal, 2026
+Asistente de preguntas sobre documentos técnicos: reescribe la consulta, busca en una base vectorial y un LLM juez evalúa cada fragmento y descarta los irrelevantes antes de responder; si no queda ninguno, dice que no lo sabe en lugar de inventar. 100 % local con Ollama.
+`Python` `LangGraph` `LangChain` `ChromaDB` `Ollama` `Pydantic`
 
 **[Asistente inteligente para empresas de reformas](https://github.com/JoseBurguillos/Asistente-empresa-de-reformas)**
 Prototipo funcional que automatiza solicitudes por WhatsApp Cloud API con IA, gestión del contexto y validación de datos, sobre un flujo de n8n de más de 50 nodos. Integra Google Drive y generación de bocetos con FLUX, y tiene un panel de administración para solicitudes, visitas y presupuestos con autenticación JWT.
@@ -41,13 +47,9 @@ Prototipo funcional que automatiza solicitudes por WhatsApp Cloud API con IA, ge
 Plataforma de adopción con catálogo, solicitudes, favoritos, mensajería y panel de administración.
 `Angular` `TypeScript` `Node.js` `Express` `MongoDB` `JWT` `Cloudinary` `Stripe`
 
-**[Sistema de fichaje de empleados](https://github.com/JoseBurguillos/ProgramaFichajeEmpresa)** · Proyecto personal, 2026
-Registro de entradas y salidas con autenticación por token, geolocalización, historial y panel de administración.
-`Angular` `Python` `SQLite`
-
 ## Experiencia
 
-- **Programador web en prácticas** · Deuser / Indra Group · 2024, 4 meses
+- **Programador web en prácticas** · Deuser / Indra Group · marzo 2025 y marzo–mayo 2026 (4 meses)
   Desarrollo y mantenimiento de aplicaciones con C#, Angular, Node.js y React; creación de APIs y endpoints; MongoDB, Git y Docker.
 - **Técnico IT en prácticas** · Recosur · marzo–junio 2024
   Incidencias de hardware y software, mantenimiento de equipos y redes, helpdesk y soporte telefónico, Active Directory.
