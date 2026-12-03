@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  📍 Lucena (Córdoba) · Disponible para mudarme a cualquier parte de España · Incorporación inmediata
+  📍 Córdoba · Disponible para mudarme a cualquier parte de España · Incorporación inmediata
 </p>
 
 ## Sobre mí
